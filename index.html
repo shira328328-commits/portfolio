@@ -77,6 +77,8 @@ html[lang=he] .big{font-size:calc(430*var(--u));line-height:.85}
 .hero .big{font-size:min(calc(440*var(--u)),24vw,40vh)}
 .intro{z-index:5}
 .hero .big>span{display:inline-block;white-space:nowrap}
+.follow.auto img{clip-path:none;transform:none;opacity:0;transition:opacity .8s}
+.follow.auto img.on{opacity:1}
 .follow.auto{position:relative;left:auto;top:auto;transform:none!important;margin:36px auto 0;width:62vw;opacity:1;scale:1}
 @keyframes drift{from{transform:scale(1.04)}to{transform:scale(1.04) translateY(-2%)}}
 .hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:clamp(52px,calc(85*var(--u)),85px)!important;padding-bottom:calc(120*var(--u))}
@@ -184,8 +186,6 @@ html[dir=rtl] .phead .back svg{transform:scaleX(-1)}
 .phead,.project .more,.project #outro,.project .embed,.project .proto{background:var(--bg)}
 .sl{overflow:hidden;position:relative}
 .sl img{position:absolute;inset:0;width:100%;height:100%;display:block;will-change:transform}
-.sl img{opacity:0;transition:opacity .5s}
-.sl.ld img{opacity:1}
 .proto{display:flex;align-items:center;justify-content:center;gap:18px;border-bottom:var(--line);padding:clamp(22px,calc(44*var(--u)),44px);font-family:var(--f-wide);font-size:clamp(14px,calc(30*var(--u)),30px);text-transform:lowercase;position:relative;overflow:hidden;isolation:isolate;transition:color .4s}
 html[lang=he] .proto{text-transform:none}
 .proto svg{width:clamp(22px,calc(40*var(--u)),40px);transition:transform .5s var(--ease)}
