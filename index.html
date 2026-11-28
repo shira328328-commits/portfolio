@@ -82,7 +82,6 @@ html[lang=he] .big{font-size:calc(430*var(--u));line-height:.85}
 .hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:clamp(52px,calc(85*var(--u)),85px)!important;padding-bottom:calc(120*var(--u))}
 .intro{position:absolute;left:calc(106*var(--u));bottom:calc(230*var(--u));width:calc(430*var(--u));min-width:260px;font-size:clamp(15px,calc(24*var(--u)),24px);line-height:1.35}
 .intro em{transition:color .8s}
-.intro.typing em{color:var(--fg)}
 .intro .caret{display:inline-block;width:2px;height:1em;background:var(--accent);margin-left:3px;vertical-align:-.12em;animation:blink .8s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .scroll{position:absolute;right:calc(106*var(--u));bottom:calc(60*var(--u));display:flex;align-items:center;gap:16px;font-family:var(--f-nav);font-size:clamp(13px,calc(20*var(--u)),20px);letter-spacing:.12em;text-transform:uppercase;z-index:5}
@@ -233,6 +232,8 @@ html[lang=he] .proto{text-transform:none}
   .card .name{top:116px;inset-inline-start:30px}
   .card .go{top:36px;inset-inline-end:28px}
   .contact .badge.c,.section .badge.p{display:none}
+  form{width:auto;min-width:0;margin-left:16px;margin-right:16px}
+  .section .big{font-size:19vw}
   .wide{font-size:5.6vw}.script{font-size:10vw}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.ch>span{opacity:1;transform:none}}
