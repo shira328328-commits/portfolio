@@ -577,5 +577,19 @@ addEventListener("load",()=>document.body.classList.add("loaded"));
 setTimeout(()=>document.body.classList.add("loaded"),1200);
 alignIntro(); document.fonts&&document.fonts.ready.then(alignIntro); addEventListener("load",alignIntro);
 </script>
+<script data-goatcounter="https://shiraraudi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a,button"); if(!a||!window.goatcounter||!goatcounter.count) return;
+  let n=null;
+  if(a.closest(".footer")) n="click-"+(a.getAttribute("aria-label")||"link").toLowerCase();
+  else if(a.classList.contains("card")) n="open-project-"+(a.getAttribute("href")||"").replace("#","");
+  else if(a.classList.contains("proto")) n="click-prototype";
+  else if(a.classList.contains("cv")) n="click-cv";
+  if(n) goatcounter.count({path:n,title:n,event:true});
+},true);
+document.addEventListener("submit",()=>{ if(window.goatcounter&&goatcounter.count) goatcounter.count({path:"form-sent",title:"form-sent",event:true}); },true);
+addEventListener("hashchange",()=>{const h=location.hash.slice(1); if(["shiftap","hilan","rental"].includes(h)&&window.goatcounter&&goatcounter.count) goatcounter.count({path:"/project/"+h,title:h});});
+</script>
 </body>
 </html>
